@@ -1,0 +1,32 @@
+[
+  {
+    "id": "chaat-counter",
+    "alt": "Premium chaat counter",
+    "image": "gallery-chaat-counter.png",
+    "size": "tall"
+  },
+  {
+    "id": "street-food",
+    "alt": "Indian street food spread",
+    "image": "gallery-street-food.png",
+    "size": "wide"
+  },
+  {
+    "id": "wedding-buffet",
+    "alt": "Wedding buffet service",
+    "image": "gallery-wedding-buffet.png",
+    "size": "standard"
+  },
+  {
+    "id": "dessert",
+    "alt": "Dessert and chaat styling",
+    "image": "gallery-dessert.png",
+    "size": "standard"
+  },
+  {
+    "id": "live-station",
+    "alt": "Live catering station",
+    "image": "gallery-live-station.png",
+    "size": "tall"
+  }
+]

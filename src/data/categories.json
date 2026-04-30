@@ -1,0 +1,32 @@
+[
+  {
+    "id": "birthday",
+    "title": "Birthday",
+    "image": "service-birthday.png"
+  },
+  {
+    "id": "wedding",
+    "title": "Engagement & Wedding",
+    "image": "service-wedding.png"
+  },
+  {
+    "id": "cocktails",
+    "title": "Cocktails",
+    "image": "service-cocktails.png"
+  },
+  {
+    "id": "mehendi",
+    "title": "Mehendi & Sangeet",
+    "image": "service-mehendi.png"
+  },
+  {
+    "id": "parties",
+    "title": "House Parties",
+    "image": "service-house-parties.png"
+  },
+  {
+    "id": "corporates",
+    "title": "Corporates",
+    "image": "service-corporates.png"
+  }
+]
